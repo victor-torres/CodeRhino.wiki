@@ -4,5 +4,5 @@ Welcome to the CodeRhino wiki!
 
 ### Helpers
 
-- [Self-signing a JAR file](https://github.com/victor-torres/CodeRhino/wiki/Enabling-Java-Plugin-on-Google-Chrome)
-- [Enabling Java on Google Chrome](https://github.com/victor-torres/CodeRhino/wiki/Self-signing-a-JAR-file-in-Unix-based-systems)
+- [Self-signing a JAR file](https://github.com/victor-torres/CodeRhino/wiki/Self-signing-a-JAR-file-in-Unix-based-systems)
+- [Enabling Java on Google Chrome](https://github.com/victor-torres/CodeRhino/wiki/Enabling-Java-Plugin-on-Google-Chrome)
